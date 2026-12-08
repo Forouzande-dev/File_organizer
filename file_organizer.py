@@ -79,7 +79,7 @@ for file in files:
         
     else :
         
-        print("Unkown file:" , file)
+        print("Unknown file type:" , file)
         
       
         
